@@ -8,13 +8,10 @@ import java.util.concurrent.atomic.AtomicLong;
 
 public class OrderRepository {
     private List<Order> orderList = new ArrayList<>();
-    private static final AtomicLong NEXT_ID = new AtomicLong(1);
+    private static final AtomicLong NEXT_ID = new AtomicLong();
 
     public OrderRepository(List<Order> orders) {
-        if(orders != null && !orders.isEmpty())
-            this.orderList = orders;
-        else
-            this.orderList = new ArrayList<>();
+        this.orderList = (orders != null) ? orders : new ArrayList<>();
     }
 
     public Order save(String customer, double amount) {
