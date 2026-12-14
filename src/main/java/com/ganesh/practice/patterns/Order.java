@@ -21,7 +21,7 @@ public class Order {
                 '}';
     }
 
-    public Order(int id, String customer, double amount, String status) {
+    public Order(long id, String customer, double amount, String status) {
         this.id = id;
         this.customer = customer;
         this.amount = amount;
