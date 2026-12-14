@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.concurrent.atomic.AtomicLong;
 
 public class OrderRepository {
-    private List<Order> orderList = new ArrayList<>();
+    private final List<Order> orderList;
     private static final AtomicLong NEXT_ID = new AtomicLong();
 
     public OrderRepository(List<Order> orders) {
