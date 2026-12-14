@@ -11,6 +11,16 @@ public class Order {
     public Order() {
     }
 
+    @Override
+    public String toString() {
+        return "Order{" +
+                "id=" + id +
+                ", customer='" + customer + '\'' +
+                ", amount=" + amount +
+                ", status='" + status + '\'' +
+                '}';
+    }
+
     public Order(int id, String customer, double amount, String status) {
         this.id = id;
         this.customer = customer;
