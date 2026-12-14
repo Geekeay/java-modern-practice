@@ -1,0 +1,11 @@
+Item,Quantity,Currency,Price,Total Before Discount,Discount,VAT,Net Total
+a4 copy paper,20,EUR,4.2,84.0,8.4,16.63,92.23
+a3 photo paper,5,EUR,12.5,62.5,0.0,13.75,76.25
+black ink cartridge,4,EUR,28.0,112.0,0.0,24.64,136.64
+color ink cartridge,3,EUR,34.0,102.0,10.2,20.2,112.0
+toner drum,2,USD,65.0,130.0,0.0,28.6,158.6
+laminating pouches,10,EUR,7.5,75.0,0.0,16.5,91.5
+label sheets,8,EUR,5.0,40.0,0.0,8.8,48.8
+envelope pack,14,EUR,3.1,43.4,0.0,9.55,52.95
+cardstock paper,6,USD,8.5,51.0,0.0,11.22,62.22
+binding combs,12,EUR,2.4,28.8,0.0,6.34,35.14

@@ -1,0 +1,11 @@
+Item,Quantity,Currency,Price,Total Before Discount,Discount,VAT,Net Total
+notebook,7,EUR,1.0,7.0,0.0,1.54,8.54
+printer paper,4,EUR,1.5,6.0,0.0,1.32,7.32
+pencil,10,EUR,0.15,1.5,0.0,0.33,1.83
+pencil,15,EUR,0.15,2.25,0.0,0.49,2.75
+folder,10,USD,1.53,15.26,0.0,3.36,18.62
+pen,7,EUR,0.8,5.6,0.0,1.23,6.83
+eraser,10,EUR,0.6,6.0,0.0,1.32,7.32
+pencil,6,EUR,0.85,5.1,0.0,1.12,6.22
+bag,2,EUR,20,40,0,0.19,23.8
+box,2,EUR,10,10,0,0.10,10.1

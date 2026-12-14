@@ -1,0 +1,11 @@
+Item,Quantity,Currency,Price,Total Before Discount,Discount,VAT,Net Total
+spiral notebook,12,EUR,2.5,30.0,0.0,6.6,36.6
+ballpoint pen,25,EUR,0.6,15.0,0.0,3.3,18.3
+sticky notes,15,EUR,1.2,18.0,0.0,3.96,21.96
+stapler,4,EUR,6.5,26.0,0.0,5.72,31.72
+staples box,10,EUR,1.1,11.0,0.0,2.42,13.42
+highlighter set,8,USD,3.4,27.2,0.0,5.98,33.18
+desk organizer,3,EUR,14.0,42.0,4.2,8.32,46.12
+paper clips,20,EUR,0.75,15.0,0.0,3.3,18.3
+ring binder,6,EUR,3.2,19.2,0.0,4.22,23.42
+correction tape,9,USD,1.8,16.2,0.0,3.56,19.76

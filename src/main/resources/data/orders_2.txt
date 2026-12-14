@@ -1,0 +1,11 @@
+Item,Quantity,Currency,Price,Total Before Discount,Discount,VAT,Net Total
+wireless mouse,5,EUR,18.0,90.0,0.0,17.1,107.1
+mechanical keyboard,3,EUR,55.0,165.0,16.5,28.21,176.71
+usb-c cable,12,EUR,6.5,78.0,0.0,14.82,92.82
+hdmi adapter,6,EUR,11.0,66.0,0.0,12.54,78.54
+mouse pad,10,EUR,4.5,45.0,0.0,8.55,53.55
+webcam,2,USD,45.0,90.0,0.0,17.1,107.1
+usb flash drive,15,EUR,8.0,120.0,12.0,20.52,128.52
+laptop stand,4,EUR,24.0,96.0,0.0,18.24,114.24
+screen cleaner,8,EUR,5.25,42.0,0.0,7.98,49.98
+headset,3,USD,38.0,114.0,0.0,21.66,135.66
