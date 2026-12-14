@@ -2,11 +2,13 @@ package com.ganesh.practice.patterns;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Random;
+
+import java.util.concurrent.atomic.AtomicLong;
+
 
 public class OrderService {
     private static final List<Order> ORDERS = new ArrayList<>();
-    private static final Random RANDOM = new Random();
+    private static final AtomicLong NEXT_ID = new AtomicLong(1);
     public  OrderService() {
     }
     public Order placeOrder(String customer, double amount) {
@@ -24,7 +26,7 @@ public class OrderService {
     }
 
     private Order saveOrder(String customer, double amount) {
-        Order order = new Order(RANDOM.nextInt(100000), customer, amount,"NEW");
+        Order order = new Order(NEXT_ID.incrementAndGet(), customer, amount,"NEW");
         ORDERS.add(order);
         System.out.println("Order Saved "+order);
         return order;

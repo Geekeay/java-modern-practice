@@ -3,7 +3,7 @@ package com.ganesh.practice.patterns;
 
 
 public class Order {
-     int id;
+     long id;
      String customer;
      double amount;
      String status;
@@ -28,11 +28,11 @@ public class Order {
         this.status = status;
     }
 
-    public int getId() {
+    public long getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(long id) {
         this.id = id;
     }
 
