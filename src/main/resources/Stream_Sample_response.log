@@ -1,0 +1,174 @@
+HTTP status: 200
+event: message_start
+data: {"type":"message_start","message":{"model":"claude-haiku-5-5","id":"msg_011Ci4yeUseKkBYWPQqRXXUe","type":"message","role":"assistant","content":[],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":247,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":0},"output_tokens":3,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null}        }
+
+event: content_block_start
+data: {"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":"","signature":""}   }
+
+event: ping
+data: {"type": "ping"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":""}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":0,"delta":{"type":"signature_delta","signature":"CAQS0AgKEAgkGAI4AUIIdGhpbmtpbmcSDCiERyq93g9YJw/GtBoM0oeWvodSb1MzSx0OIjDp6dgg5ogtv39n1ztehphbSzIJlsxqhZKHeLMR8zRRbbCldvUgJ25miU9L1PxrlfYq7Qe0Vui+GQ0zm64RGuyyldSFpAHEJrrykjQqEbniLd9UeVb++WNaSoSaNQiclPCQWCWJ0Jf/NL6wGRxbC4AoYxW240VO0bL+cJDYaktMIlRJ7Jj/7ZVDMIxFZWRGFm/0N+qLHiJ0hoKUA/r4aLTTFlRNcRqGPFvdWXHZ47Hbo38GdNW8Hgc3ZOhg7K0t2yJSS3F9/h8whsr/k3ritQ99TwjTnxbskeDd3xLGb3thRL8prEDR0GNZvZmYY6bzwmO3q1p2URygiv6J49JpScO0GzVb04bpktGwzzEfZNErU4E7Sru77xY2scpdhwFitsvFrsucNZiWhK6S859PbUO67FUO9+mOjm6+8yMC1I1/A9RENUhaeU78m9ud8F8c0k7iWc/IgUgw3tLvGwW23Vuxvo3bxV6cEB6B6yrxraggbjFHHybH5nsdzQNYAR/m34i/KCMdV7Qp1POYc+h+bdzuZL4aHgWoZq5bjt77Qg2StrO4a55ZHVKTIM+63G7OX5E9MLu8J+OYLdyJIMWLuwqLgNPGXqNwUGvGSyZs6V0C1AhrY0z4Se/X64KbnWTrgN95k5mO7M2lIJdV6Hrj2Ce8wQnL7ra/mv88hqbSYpHATbwjXO1b4Sh11auG6WrfgOZMQW4SykIuegnXNXdUh/H/Nugq27RcpRLOjZL2CXALoKYFN1aLXNFKUYXhbzNDX9Fu6tRntthSYtBSCC+giVBx47u/vp8fTN4QAWs+PFcUPBIn6lPlWVAb4ZfWJ0STy6aSy2Bh66SOLmBh28NByb7Yri3UIhXDeIKdAuWheoM2y0YzPu/IgS/NIHlFRaHai6m+dmT0sNISaPh6rLVv7KhWKUlwEFUaqvH276rbtb6DCFfSbbYc5YfPO/XeeoqbwGufBLtEchO5wlv66uDZNvHHnq3dhmnmJ7702a8GfKst8xJ5DcEmjHDkpoc8vt0TmKdYb2n3hUrv3Xc/qI/gjnEDwSsKx94i+3fIKMeEyDpyumT180vTMT5zaeDIVJfSmQfRdz5+gtkBAsTtbwoSAML5d/6h5q3E3NBUf6oyOFyS+xXxPL+qkeo2u01NKiG3r5FolNu+NUDDhA/RRo9RS2WBSGQdMtUTcNwliF7A5AXB3YP84ah0faMLopoMevQnjPE+L6Umn1yC6t2kCKaUUkI4utXCYzSTYRD7YkimvGYGXYWoM5lOamtulkV5ZuMrNAo+XejBgUUWu8pkEqfGc7kULkygGtGZAGlOcWoTGE2MKhKFsa2RuFegojU2/PvIO5zemcTLBTQMHuVGsi6qAIm4mmBLmcIY5EO/MQBSRRTH5gJT7VNOxeRvIYUH7v5wYEUYAQ=="}          }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":0            }
+
+event: content_block_start
+data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Order 1001 "}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"(Fibre"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 1000 at"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" Hauptst"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"r. 5,"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" 44137 "}              }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"Dortmund,"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" requested for 2026"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"-12-20) fail"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ed during resource reserv"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ation on 2026-"}    }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"12-10 at "}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"09:13. The system"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" raised error N"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"E-4012"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", \"no free"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" port on OL"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"T DO-"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"07,\" so the"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" order could not sec"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ure a port on"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" that OLT"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":". The order data"} }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" doesn't"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" include a resolution"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", so support should"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" confirm port"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" availability on O"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"LT DO"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"-07 and"}       }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" either free a port"}            }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" or arrange"}           }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" an alternative"}         }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" resource before ret"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"rying. Because"}          }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" the order is in F"}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"AILED state,"}   }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" it will likely"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" need to be re"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"-run or res"}        }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"ubmitted once"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" capacity is available"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":", and the team should"}}
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" check whether that can"}             }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" still meet the "}     }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"2026-12-"}               }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"20 requested date"}      }
+
+event: content_block_delta
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"."}       }
+
+event: content_block_stop
+data: {"type":"content_block_stop","index":1     }
+
+event: message_delta
+data: {"type":"message_delta","delta":{"stop_reason":"end_turn","stop_sequence":null,"stop_details":null,"container":null},"usage":{"input_tokens":247,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":394,"output_tokens_details":{"thinking_tokens":172}} }
+
+event: message_stop
+data: {"type":"message_stop"           }
